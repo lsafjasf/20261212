@@ -1,0 +1,11 @@
+# Go build and test artifacts
+/bin/
+*.test
+*.out
+
+# Large local benchmark databases; JSON reports under artifacts/ are kept.
+artifacts/bench-root/
+artifacts/bench-full/
+
+# Editor/OS files
+.DS_Store
