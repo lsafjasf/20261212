@@ -1,0 +1,91 @@
+{
+  "config": {
+    "Layers": 100000,
+    "LayerSize": 4096,
+    "Workers": 4,
+    "PullWorkers": 8,
+    "Baseline": 2000000000,
+    "PostWindow": 1000000000,
+    "Root": "",
+    "Keep": false
+  },
+  "source_repository": "source",
+  "target_repository": "target",
+  "baseline_pull": {
+    "duration_ms": 2001.05171,
+    "bytes": 9984638976,
+    "requests": 609414,
+    "errors": 0,
+    "digest_mismatches": 0,
+    "mixed_generations": 0,
+    "generation_one_requests": 609414,
+    "generation_two_requests": 0,
+    "throughput_mib_per_second": 4758.5445705448565
+  },
+  "during_migration_pull": {
+    "duration_ms": 3486.041144,
+    "bytes": 15640788992,
+    "requests": 954638,
+    "errors": 0,
+    "digest_mismatches": 0,
+    "mixed_generations": 0,
+    "generation_one_requests": 954638,
+    "generation_two_requests": 0,
+    "throughput_mib_per_second": 4278.841853508542
+  },
+  "after_migration_pull": {
+    "duration_ms": 1000,
+    "bytes": 4897767424,
+    "requests": 298936,
+    "errors": 0,
+    "digest_mismatches": 0,
+    "mixed_generations": 0,
+    "generation_one_requests": 8,
+    "generation_two_requests": 298928,
+    "throughput_mib_per_second": 4670.875
+  },
+  "pull_throughput_ratio": 0.8991912947488927,
+  "migration": {
+    "source_generation": 1,
+    "target_generation": 2,
+    "source_repository": "source",
+    "target_repository": "target",
+    "source_manifest_digest": "sha256:28f06cccae64888ee2bedc8e3b8e83f5f1e4658cf434ee12f53fc15e53eb27e9",
+    "target_manifest_digest": "sha256:f9c041d25a3ba73fa54ee550e84077a0a9a04465ab92dfc87daff8ef6e8eaf64",
+    "source_layers": 100000,
+    "unique_layers": 100000,
+    "deduplicated_layers": 0,
+    "active_layer_bytes": 409600000,
+    "copied_layer_bytes": 409600000,
+    "layers_per_second": 28685.840538360204,
+    "temp_limit_bytes": 49152000,
+    "temp_peak_bytes": 16384,
+    "temp_ratio": 0.00004,
+    "copy_duration_ms": 1802.509444,
+    "verify_duration_ms": 441.120011,
+    "prepare_duration_ms": 790.969723,
+    "cutover_duration_ms": 0.000158,
+    "total_duration_ms": 3486.040434,
+    "checks": {
+      "manifest_complete": true,
+      "digests_verified": true,
+      "temp_within_budget": true,
+      "cutover_within_budget": true,
+      "migration_within_12m": true
+    }
+  },
+  "elapsed_ms": 7934.105457,
+  "checks": {
+    "manifest_complete": true,
+    "digests_verified": true,
+    "zero_mixed_generations": true,
+    "zero_digest_mismatches": true,
+    "zero_pull_errors": true,
+    "cutover_within_18s": true,
+    "migration_within_12m": true,
+    "temp_within_12_percent": true,
+    "pull_throughput_at_least_75_percent": true,
+    "active_generation_two": true
+  },
+  "pass": true
+}
