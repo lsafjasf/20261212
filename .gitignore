@@ -1,0 +1,4 @@
+/bin/
+/rfbench
+*.test
+*.out
