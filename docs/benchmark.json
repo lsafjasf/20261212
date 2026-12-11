@@ -1,0 +1,40 @@
+{
+  "online_requests": 128000,
+  "online_failures": 0,
+  "online_p50_ms": 1.212,
+  "online_p99_ms": 3.188,
+  "scan_chunks": 128,
+  "scan_failures": 0,
+  "content_mismatches": 0,
+  "fallback_switched": true,
+  "unsupported_alignment_events": 1,
+  "duplicate_rereads": 0,
+  "rss_peak_bytes": 318185472,
+  "baseline": {
+    "name": "baseline-aligned-only",
+    "elapsed_ms": 43.52,
+    "simulated_io_ms": 1638.4,
+    "bytes_per_second": 40960000,
+    "physical_bytes": 67108864,
+    "expected_bytes": 67108864
+  },
+  "fallback_scan": {
+    "name": "fallback-direct",
+    "elapsed_ms": 183.895,
+    "simulated_io_ms": 4751.36,
+    "bytes_per_second": 28248275.862068966,
+    "physical_bytes": 134217728,
+    "expected_bytes": 134217728
+  },
+  "throughput_pct_of_baseline": 68.96551724137932,
+  "legitimate_scan_completion_pct": 100,
+  "checks": {
+    "content_verified": true,
+    "legitimate_scan_completion_100pct": true,
+    "online_p99_under_75ms": true,
+    "rss_under_384mib": true,
+    "throughput_at_least_65pct": true,
+    "zero_duplicate_rereads": true
+  },
+  "pass": true
+}

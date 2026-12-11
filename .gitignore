@@ -1,0 +1,3 @@
+bin/
+*.out
+docs/benchmark-latest.json
