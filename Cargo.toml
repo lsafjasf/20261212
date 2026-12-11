@@ -1,0 +1,8 @@
+[package]
+name = "muxchan"
+version = "0.1.0"
+edition = "2024"
+description = "Checked decoder for a binary multiplexed channel table"
+license = "MIT"
+
+[dependencies]
