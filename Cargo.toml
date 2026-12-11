@@ -1,0 +1,11 @@
+[package]
+name = "subidx"
+version = "0.1.0"
+edition = "2024"
+description = "Streaming subtitle timecode index with joint field validation"
+
+[dependencies]
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
