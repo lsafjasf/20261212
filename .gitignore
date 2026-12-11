@@ -1,0 +1,12 @@
+# Go build artifacts
+/wal-tier-demo
+/cmd/wal-tier-demo/wal-tier-demo
+*.test
+
+# Local WAL demonstration data
+/.wal-demo/
+/wal-data/
+
+# Editor/OS files
+.DS_Store
+*.swp
