@@ -1,0 +1,19 @@
+[package]
+name = "mmap-file-service"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Memory-mapped file service with atomic generations and runtime-tunable page cleaning"
+
+[lib]
+name = "mmap_file_service"
+path = "src/lib.rs"
+
+[[bin]]
+name = "mmap-stress"
+path = "src/bin/stress.rs"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+
