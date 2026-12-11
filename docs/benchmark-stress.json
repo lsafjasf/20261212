@@ -1,0 +1,32 @@
+{
+  "jobs": 100000,
+  "concurrent_tasks": 100000,
+  "allocations": 100000,
+  "failures": 0,
+  "failure_rate_pct": 0,
+  "p50_ms": 0.000635,
+  "p99_ms": 4.160965,
+  "p999_ms": 10.11981,
+  "content_mismatches": 0,
+  "reconfigurations": 216,
+  "generation_count": 1,
+  "elapsed_ms": 98.155731,
+  "jobs_per_second": 1018789.2136425534,
+  "rss_peak_bytes": 83701760,
+  "mapped_peak_bytes": 58900480,
+  "deferred_large": {
+    "succeeded": true,
+    "waited_ms": 150.242086
+  },
+  "checks": {
+    "all_allocations_succeeded": true,
+    "failure_rate_below_0_001_pct": true,
+    "content_byte_exact": true,
+    "p99_at_most_160_ms": true,
+    "rss_at_most_640_mib": true,
+    "reconfiguration_happened": true,
+    "large_deferred_within_8_s": true,
+    "reconfiguration_had_no_error": true
+  },
+  "pass": true
+}
