@@ -1,0 +1,5 @@
+/bin/
+/.tmptest/
+/.acceptance*/
+*.prof
+coverage.out
