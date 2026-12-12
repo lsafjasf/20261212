@@ -1,0 +1,148 @@
+{
+  "generated_at": "2026-12-12T00:59:54.019273234Z",
+  "go_version": "go1.27.4",
+  "num_cpu": 20,
+  "hostname": "CHINAMI-5H6MIL1",
+  "config": {
+    "keys": 200000,
+    "key_bytes": 16,
+    "value_bytes": 128,
+    "writers": 8,
+    "writes": 400000,
+    "delete_fraction": 0.25,
+    "backups": 2,
+    "compact_every_ms": 40,
+    "p99_limit_ms": 150,
+    "space_limit": 0.1,
+    "billion_limit_seconds": 1800
+  },
+  "result": {
+    "seed_seconds": 0.4446482,
+    "seed_keys_per_second": 449793.7920360411,
+    "scenario_seconds": 1.145130689,
+    "write_samples": 400000,
+    "write_latency_ms": {
+      "count": 400000,
+      "min_ms": 0,
+      "p50_ms": 0.002,
+      "p95_ms": 0.005,
+      "p99_ms": 0.712,
+      "max_ms": 15.37,
+      "mean_ms": 0.021
+    },
+    "overlap_write_latency_ms": {
+      "count": 96811,
+      "min_ms": 0,
+      "p50_ms": 0.002,
+      "p95_ms": 0.006,
+      "p99_ms": 0.705,
+      "max_ms": 8.413,
+      "mean_ms": 0.022
+    },
+    "backups": [
+      {
+        "index": 0,
+        "dir": "/tmp/pitbackup-bench-69795438/backup-0",
+        "snapshot_seq": 282032,
+        "key_count": 183209,
+        "logical_bytes": 26382096,
+        "backup_bytes": 26935418,
+        "extra_ratio": 0.02097339043872784,
+        "export_seconds": 0.1302067,
+        "keys_per_second": 1407062.7701953892,
+        "logical_mib_per_second": 193.2306660729752,
+        "diff": {
+          "Compared": 183209,
+          "Missing": 0,
+          "Extra": 0,
+          "Mismatch": 0,
+          "Resurrected": 0
+        },
+        "restore_ok": true
+      },
+      {
+        "index": 1,
+        "dir": "/tmp/pitbackup-bench-69795438/backup-1",
+        "snapshot_seq": 520598,
+        "key_count": 159987,
+        "logical_bytes": 23038128,
+        "backup_bytes": 23521368,
+        "extra_ratio": 0.020975662605920063,
+        "export_seconds": 0.1531689,
+        "keys_per_second": 1044513.6055687545,
+        "logical_mib_per_second": 143.44211502256456,
+        "diff": {
+          "Compared": 159987,
+          "Missing": 0,
+          "Extra": 0,
+          "Mismatch": 0,
+          "Resurrected": 0
+        },
+        "restore_ok": true
+      }
+    ],
+    "steady_state_backup": {
+      "index": -1,
+      "dir": "/tmp/pitbackup-bench-69795438/steady-backup",
+      "snapshot_seq": 600000,
+      "key_count": 156890,
+      "logical_bytes": 22592160,
+      "backup_bytes": 23066053,
+      "extra_ratio": 0.02097599344197279,
+      "export_seconds": 0.059928683,
+      "keys_per_second": 2617945.066471759,
+      "logical_mib_per_second": 359.52004391854604,
+      "diff": {
+        "Compared": 156890,
+        "Missing": 0,
+        "Extra": 0,
+        "Mismatch": 0,
+        "Resurrected": 0
+      },
+      "restore_ok": true
+    },
+    "engine_stats": {
+      "Seq": 600000,
+      "Files": 2,
+      "FilesByLevel": [
+        0,
+        2
+      ],
+      "PhysicalBytes": 26698312,
+      "LogicalBytes": 22592160,
+      "Compactions": 5,
+      "CompactionInputBytes": 197073781,
+      "CompactionOutputBytes": 139875229,
+      "CompactionDuration": 471528850,
+      "Flushes": 11,
+      "BackupCount": 3,
+      "PinnedTables": 0,
+      "PinnedBytes": 0,
+      "BackgroundErrors": 0,
+      "LastBackgroundError": ""
+    },
+    "compaction_runs": 25
+  },
+  "projection": {
+    "steady_export_keys_per_second": 2617945.066471759,
+    "steady_projected_billion_seconds": 381.97898527630826,
+    "steady_projected_billion_minutes": 6.366316421271804,
+    "interleaved_worst_backup_keys_per_second": 1044513.6055687545,
+    "interleaved_projected_billion_seconds": 957.3834124022577,
+    "projected_billion_seconds": 381.97898527630826,
+    "projected_billion_minutes": 6.366316421271804,
+    "limit_seconds": 1800,
+    "scale_note": "The 1e9/30min gate projects from the converged steady-state export throughput; interleaved worst-case throughput is reported separately. Both are linear estimates, not a measured 1e9-key run."
+  },
+  "gates": {
+    "backup_restore_roundtrip": true,
+    "billion_keys_30min": true,
+    "consistency_diff_zero": true,
+    "deleted_resurrection_zero": true,
+    "extra_space_within_limit": true,
+    "steady_export_diff_zero": true,
+    "write_p99_all_within_limit": true,
+    "write_p99_overlap_limit": true
+  },
+  "pass": true
+}

@@ -1,0 +1,168 @@
+{
+  "generated_at": "2026-12-12T00:59:01.070358415Z",
+  "go_version": "go1.27.4",
+  "num_cpu": 20,
+  "hostname": "CHINAMI-5H6MIL1",
+  "config": {
+    "keys": 2000000,
+    "key_bytes": 16,
+    "value_bytes": 128,
+    "writers": 8,
+    "writes": 4000000,
+    "delete_fraction": 0.25,
+    "backups": 3,
+    "compact_every_ms": 40,
+    "p99_limit_ms": 150,
+    "space_limit": 0.1,
+    "billion_limit_seconds": 1800
+  },
+  "result": {
+    "seed_seconds": 5.199984029,
+    "seed_keys_per_second": 384616.56590599497,
+    "scenario_seconds": 26.356614646,
+    "write_samples": 4000000,
+    "write_latency_ms": {
+      "count": 4000000,
+      "min_ms": 0,
+      "p50_ms": 0.002,
+      "p95_ms": 0.007,
+      "p99_ms": 0.826,
+      "max_ms": 454.53,
+      "mean_ms": 0.034
+    },
+    "overlap_write_latency_ms": {
+      "count": 2979358,
+      "min_ms": 0,
+      "p50_ms": 0.002,
+      "p95_ms": 0.007,
+      "p99_ms": 0.836,
+      "max_ms": 454.53,
+      "mean_ms": 0.035
+    },
+    "backups": [
+      {
+        "index": 0,
+        "dir": "artifacts/run/large5/backup-0",
+        "snapshot_seq": 2801320,
+        "key_count": 1834965,
+        "logical_bytes": 264234960,
+        "backup_bytes": 269773966,
+        "extra_ratio": 0.020962426773504916,
+        "export_seconds": 4.990727097,
+        "keys_per_second": 367674.8827045712,
+        "logical_mib_per_second": 50.49246130891633,
+        "diff": {
+          "Compared": 1834965,
+          "Missing": 0,
+          "Extra": 0,
+          "Mismatch": 0,
+          "Resurrected": 0
+        },
+        "restore_ok": true
+      },
+      {
+        "index": 1,
+        "dir": "artifacts/run/large5/backup-1",
+        "snapshot_seq": 4000606,
+        "key_count": 1684446,
+        "logical_bytes": 242560224,
+        "backup_bytes": 247644776,
+        "extra_ratio": 0.02096201890051025,
+        "export_seconds": 8.132246837,
+        "keys_per_second": 207131.68620707965,
+        "logical_mib_per_second": 28.44520837194392,
+        "diff": {
+          "Compared": 1684446,
+          "Missing": 0,
+          "Extra": 0,
+          "Mismatch": 0,
+          "Resurrected": 0
+        },
+        "restore_ok": true
+      },
+      {
+        "index": 2,
+        "dir": "artifacts/run/large5/backup-2",
+        "snapshot_seq": 5914684,
+        "key_count": 1570491,
+        "logical_bytes": 226150704,
+        "backup_bytes": 230891351,
+        "extra_ratio": 0.02096233580595,
+        "export_seconds": 8.943678,
+        "keys_per_second": 175597.89160566826,
+        "logical_mib_per_second": 24.114700690475683,
+        "diff": {
+          "Compared": 1570491,
+          "Missing": 0,
+          "Extra": 0,
+          "Mismatch": 0,
+          "Resurrected": 0
+        },
+        "restore_ok": true
+      }
+    ],
+    "steady_state_backup": {
+      "index": -1,
+      "dir": "artifacts/run/large5/steady-backup",
+      "snapshot_seq": 6000000,
+      "key_count": 1567711,
+      "logical_bytes": 225750384,
+      "backup_bytes": 230482643,
+      "extra_ratio": 0.020962351940008218,
+      "export_seconds": 1.512582549,
+      "keys_per_second": 1036446.5734689631,
+      "logical_mib_per_second": 142.33427675202435,
+      "diff": {
+        "Compared": 1567711,
+        "Missing": 0,
+        "Extra": 0,
+        "Mismatch": 0,
+        "Resurrected": 0
+      },
+      "restore_ok": true
+    },
+    "engine_stats": {
+      "Seq": 6000000,
+      "Files": 16,
+      "FilesByLevel": [
+        0,
+        16
+      ],
+      "PhysicalBytes": 266830504,
+      "LogicalBytes": 225750384,
+      "Compactions": 5,
+      "CompactionInputBytes": 2014811974,
+      "CompactionOutputBytes": 1443158230,
+      "CompactionDuration": 28374373133,
+      "Flushes": 91,
+      "BackupCount": 4,
+      "PinnedTables": 0,
+      "PinnedBytes": 0,
+      "BackgroundErrors": 0,
+      "LastBackgroundError": ""
+    },
+    "compaction_runs": 4
+  },
+  "projection": {
+    "steady_export_keys_per_second": 1036446.5734689631,
+    "steady_projected_billion_seconds": 964.8350678154328,
+    "steady_projected_billion_minutes": 16.080584463590547,
+    "interleaved_worst_backup_keys_per_second": 175597.89160566826,
+    "interleaved_projected_billion_seconds": 5694.8291967289215,
+    "projected_billion_seconds": 964.8350678154328,
+    "projected_billion_minutes": 16.080584463590547,
+    "limit_seconds": 1800,
+    "scale_note": "The 1e9/30min gate projects from the converged steady-state export throughput; interleaved worst-case throughput is reported separately. Both are linear estimates, not a measured 1e9-key run."
+  },
+  "gates": {
+    "backup_restore_roundtrip": true,
+    "billion_keys_30min": true,
+    "consistency_diff_zero": true,
+    "deleted_resurrection_zero": true,
+    "extra_space_within_limit": true,
+    "steady_export_diff_zero": true,
+    "write_p99_all_within_limit": true,
+    "write_p99_overlap_limit": true
+  },
+  "pass": true
+}

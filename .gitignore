@@ -1,0 +1,7 @@
+bin/
+.benchmark-work/
+*.test
+*.out
+artifacts/run/
+.gocache/
+.gotmp/
