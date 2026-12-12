@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+reports/*.slt
+reports/*.load.json
+reports/benchmark-*.json
+reports/*.tmp
+
+build/
+dist/
+*.egg-info/

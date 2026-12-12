@@ -1,0 +1,118 @@
+{
+  "artifact_report": "/home/hj/userfeedback/uid4-0050/artifacts/acceptance.json",
+  "checks": {
+    "error_intervals_zero": true,
+    "healthy_consistency_100": true,
+    "load_under_4s": true,
+    "localization_accuracy_100": true,
+    "memory_under_320mib": true,
+    "unit_tests": true,
+    "validation_overhead_under_10pct": true
+  },
+  "corruption_acceptance": {
+    "cases": 129,
+    "error_interval_zero_rate": 1.0,
+    "failures": [],
+    "large_cases": 9,
+    "localization_accuracy": 1.0,
+    "localized": 129,
+    "medium_cases": 120,
+    "pass": true,
+    "zero_intervals": 129
+  },
+  "elapsed_seconds": 9.913,
+  "error_interval_zero_rate": 1.0,
+  "generated_at": "2026-12-12T01:06:34Z",
+  "healthy_consistency_rate": 1.0,
+  "healthy_oracle": {
+    "failures": [],
+    "healthy_consistency_rate": 1.0,
+    "matched_queries": 2300,
+    "pass": true,
+    "query_comparisons": 2300,
+    "scenarios": 100,
+    "suffix_array_comparisons": 100,
+    "suffix_array_match_rate": 1.0
+  },
+  "large_reference": {
+    "inverse_rank_ok": true,
+    "pass": true,
+    "pattern_checks": 39,
+    "permutation_ok": true,
+    "rank_count": 1000000,
+    "reference_mismatches": [],
+    "table_path": "/home/hj/userfeedback/uid4-0050/reports/suffix-table-1000000.slt"
+  },
+  "localization_accuracy": 1.0,
+  "module": "suffix_table",
+  "pass": true,
+  "performance": {
+    "acceptance_subprocess_seconds": 7.178,
+    "build": {
+      "after_queries_peak_rss_mib": 171.84,
+      "baseline_index_bytes": 8000000,
+      "build_after_save_peak_rss_mib": 171.84,
+      "build_sa_rank_seconds": 5.940169,
+      "corpus_bytes": 1000000,
+      "corpus_seconds": 0.022911,
+      "estimated_index_bytes": 8017700,
+      "phase": "build",
+      "queries": {
+        "queries": 64,
+        "query_p50_ms": 7.5767,
+        "query_p95_ms": 17.9643,
+        "query_total_seconds": 0.546494,
+        "result_records": 3733840,
+        "validation_corruptions": 0
+      },
+      "save_seconds": 0.006674,
+      "size": 1000000,
+      "table_file_bytes": 9017700,
+      "table_path": "/home/hj/userfeedback/uid4-0050/reports/suffix-table-1000000.slt",
+      "validation_metadata_bytes": 17700,
+      "validation_overhead_ratio": 0.002213
+    },
+    "load": {
+      "after_queries_peak_rss_mib": 81.02,
+      "baseline_index_bytes": 8000000,
+      "checks": {
+        "load_under_4s": true,
+        "memory_under_320mib": true,
+        "validation_overhead_under_10pct": true
+      },
+      "estimated_index_bytes": 8017700,
+      "load_after_load_peak_rss_mib": 29.754,
+      "load_seconds": 0.008925,
+      "phase": "load",
+      "queries": {
+        "queries": 64,
+        "query_p50_ms": 7.7834,
+        "query_p95_ms": 15.6873,
+        "query_total_seconds": 0.577285,
+        "result_records": 3733840,
+        "validation_corruptions": 0
+      },
+      "rank_count": 1000000,
+      "table_path": "/home/hj/userfeedback/uid4-0050/reports/suffix-table-1000000.slt",
+      "validation_metadata_bytes": 17700,
+      "validation_overhead_ratio": 0.002213
+    },
+    "pass": true
+  },
+  "report": "/home/hj/userfeedback/uid4-0050/reports/acceptance.json",
+  "suffix_array_match_rate": 1.0,
+  "thresholds": {
+    "consistency_rate_min": 1.0,
+    "error_interval_zero_rate_min": 1.0,
+    "load_seconds_max": 4.0,
+    "localization_accuracy_min": 1.0,
+    "memory_mib_max": 320.0,
+    "validation_overhead_max": 0.1
+  },
+  "unit_test_output_tail": "test_empty_pattern_returns_all_ranks_in_sa_order (test_suffix_table.HealthyQueryTests.test_empty_pattern_returns_all_ranks_in_sa_order) ... ok\ntest_queries_match_full_reference (test_suffix_table.HealthyQueryTests.test_queries_match_full_reference) ... ok\ntest_highly_repetitive_corpus (test_suffix_table.HighlyRepetitiveSuffixArrayTests.test_highly_repetitive_corpus) ... ok\ntest_corruption_outside_local_interval_does_not_change_results (test_suffix_table.LocalValidationTests.test_corruption_outside_local_interval_does_not_change_results) ... ok\ntest_each_corruption_is_localized_100_percent (test_suffix_table.LocalValidationTests.test_each_corruption_is_localized_100_percent) ... ok\ntest_known_error_interval_returns_zero_results (test_suffix_table.LocalValidationTests.test_known_error_interval_returns_zero_results) ... ok\ntest_mixed_corruptions_are_all_reported (test_suffix_table.LocalValidationTests.test_mixed_corruptions_are_all_reported) ... ok\ntest_pattern_query_on_corrupt_interval_is_suppressed (test_suffix_table.LocalValidationTests.test_pattern_query_on_corrupt_interval_is_suppressed) ... ok\ntest_invalid_interval_raises (test_suffix_table.PersistenceTests.test_invalid_interval_raises) ... ok\ntest_load_rejects_bad_magic (test_suffix_table.PersistenceTests.test_load_rejects_bad_magic) ... ok\ntest_load_rejects_truncated_file (test_suffix_table.PersistenceTests.test_load_rejects_truncated_file) ... ok\ntest_save_and_load_round_trip (test_suffix_table.PersistenceTests.test_save_and_load_round_trip) ... ok\ntest_empty_corpus_rejected (test_suffix_table.SuffixArrayTests.test_empty_corpus_rejected) ... ok\ntest_random_corpora_match_brute_force (test_suffix_table.SuffixArrayTests.test_random_corpora_match_brute_force) ... ok\ntest_small_cases_match_brute_force (test_suffix_table.SuffixArrayTests.test_small_cases_match_brute_force) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 0.448s\n\nOK\n",
+  "unit_tests": {
+    "pass": true,
+    "returncode": 0,
+    "seconds": 0.484
+  }
+}
