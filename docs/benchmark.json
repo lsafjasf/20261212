@@ -1,0 +1,49 @@
+{
+  "generated_at": "2026-12-12T00:01:59.721678554Z",
+  "go_version": "go1.27.4",
+  "keys": 24000,
+  "rounds": 10,
+  "value_bytes": 256,
+  "max_files_limit": 17,
+  "prefix_reclaim": {
+    "mode": "prefix-reclaim",
+    "prefix_reclaim": true,
+    "query_diff": 0,
+    "space_amplification": 1.0783731548790034,
+    "write_p99_ms": 43.027,
+    "compaction_mib_per_sec": 183.3726896954092,
+    "temp_peak_ratio": 0.09735715181595025,
+    "max_files_observed": 17,
+    "final_files": 12,
+    "compactions": 188,
+    "logical_bytes": 6423156,
+    "physical_bytes": 6926559,
+    "elapsed_ms": 7802.912
+  },
+  "normal": {
+    "mode": "normal",
+    "prefix_reclaim": false,
+    "query_diff": 0,
+    "space_amplification": 1.1815484903335753,
+    "write_p99_ms": 0,
+    "compaction_mib_per_sec": 198.4127429799447,
+    "temp_peak_ratio": 0.10797244270842665,
+    "max_files_observed": 61,
+    "final_files": 59,
+    "compactions": 403,
+    "logical_bytes": 6421816,
+    "physical_bytes": 7587687,
+    "elapsed_ms": 7675.327
+  },
+  "compaction_ratio": 0.9241981484724712,
+  "gates": {
+    "compaction_ratio_floor": true,
+    "file_count_within_limit": true,
+    "prefix_mode_was_enabled": true,
+    "query_diff_zero": true,
+    "space_amp_within_limit": true,
+    "temp_space_within_limit": true,
+    "write_p99_within_limit": true
+  },
+  "pass": true
+}
