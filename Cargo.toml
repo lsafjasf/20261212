@@ -1,0 +1,24 @@
+[package]
+name = "qvb"
+version = "0.1.0"
+edition = "2021"
+description = "Validated quantized-vector block decoding at truncated and mixed-precision boundaries"
+license = "MIT"
+
+[lib]
+name = "qvb"
+path = "src/lib.rs"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+
+[[bin]]
+name = "qvb-cli"
+path = "src/bin/qvb-cli.rs"
+
+[[bin]]
+name = "qvb-bench"
+path = "src/bin/bench.rs"
